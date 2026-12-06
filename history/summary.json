@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.90%",
-    "time": 945,
-    "timeDay": 795,
-    "timeWeek": 823,
-    "timeMonth": 836,
-    "timeYear": 970,
+    "time": 946,
+    "timeDay": 696,
+    "timeWeek": 831,
+    "timeMonth": 838,
+    "timeYear": 969,
     "dailyMinutesDown": {
       "2025-12-18": 280,
       "2026-01-04": 109,
@@ -34,8 +34,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 287,
-    "timeDay": 258,
-    "timeWeek": 293,
+    "timeDay": 198,
+    "timeWeek": 268,
     "timeMonth": 561,
     "timeYear": 290,
     "dailyMinutesDown": {}
@@ -46,7 +46,7 @@
     "icon": "https://scontent-prg1-1.xx.fbcdn.net/v/t1.18169-9/10329286_10152333624882870_4274816468418541583_n.png?_nc_cat=106&ccb=1-6&_nc_sid=09cbfe&_nc_ohc=nOcaOXvEHVoAX_s--0e&tn=v_q9sGbG8FnBwxyI&_nc_ht=scontent-prg1-1.xx&oh=00_AT8QD_3TSSC_2vgSrKgJFqcXpAOKt44D39PjvUAbaFoN3Q&oe=629A109B",
     "slug": "tanecni-divadlo-cz",
     "status": "down",
-    "uptime": "29.34%",
+    "uptime": "29.33%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -57,7 +57,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-05": 412,
+      "2026-12-06": 28,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -420,8 +421,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -436,10 +436,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 361,
-    "timeDay": 365,
-    "timeWeek": 325,
-    "timeMonth": 316,
-    "timeYear": 377,
+    "timeDay": 233,
+    "timeWeek": 309,
+    "timeMonth": 299,
+    "timeYear": 374,
     "dailyMinutesDown": {
       "2026-02-17": 19,
       "2026-05-19": 30
@@ -456,11 +456,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.59%",
-    "time": 377,
-    "timeDay": 330,
+    "time": 378,
+    "timeDay": 270,
     "timeWeek": 300,
     "timeMonth": 365,
-    "timeYear": 393,
+    "timeYear": 392,
     "dailyMinutesDown": {
       "2026-05-19": 18,
       "2026-09-25": 739,
@@ -473,16 +473,16 @@
     "icon": "https://www.sebastienbagnoud.eu/favicon.ico",
     "slug": "sebastien-thomas-bagnoud",
     "status": "up",
-    "uptime": "35.81%",
+    "uptime": "35.84%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "38.52%",
-    "time": 785,
-    "timeDay": 587,
-    "timeWeek": 656,
-    "timeMonth": 794,
-    "timeYear": 785,
+    "uptimeYear": "38.72%",
+    "time": 783,
+    "timeDay": 393,
+    "timeWeek": 646,
+    "timeMonth": 770,
+    "timeYear": 783,
     "dailyMinutesDown": {
       "2026-07-17": 987,
       "2026-07-16": 1440,
@@ -706,8 +706,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -716,18 +715,19 @@
     "icon": "https://bali-2017.cebre.us/build/pictures/ico-192.png",
     "slug": "bali-2017",
     "status": "down",
-    "uptime": "76.14%",
+    "uptime": "76.11%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 13885,
-    "timeDay": 19794,
-    "timeWeek": 19588,
-    "timeMonth": 19593,
-    "timeYear": 16694,
+    "time": 13929,
+    "timeDay": 19783,
+    "timeWeek": 19611,
+    "timeMonth": 19592,
+    "timeYear": 16702,
     "dailyMinutesDown": {
-      "2026-12-05": 412,
+      "2026-12-06": 28,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -1090,8 +1090,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -1100,7 +1099,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/booktile.cz.ico",
     "slug": "book-tile",
     "status": "down",
-    "uptime": "49.93%",
+    "uptime": "49.90%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1111,7 +1110,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-05": 412,
+      "2026-12-06": 28,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -1474,8 +1474,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   }
 ]
